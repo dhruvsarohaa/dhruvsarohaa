@@ -27,9 +27,14 @@
 <a href="https://github.com/dhruvsarohaa/MediRoutine"><img src="./assets/project-mediroutine.svg" alt="MediRoutine, hackathon winner" width="100%"></a>
 
 <p>
-  <!-- TODO: point this at the AutomateCLI repo once it's public -->
-  <a href="https://github.com/dhruvsarohaa"><img src="./assets/project-automatecli.svg" alt="AutomateCLI, hackathon winner" width="32.6%"></a>
+  <a href="https://github.com/dhruvsarohaa/automatecli"><img src="./assets/project-automatecli.svg" alt="AutomateCLI, hackathon winner" width="32.6%"></a>
+  <a href="https://github.com/dhruvsarohaa/SENITEL_MAIL_FINAL"><img src="./assets/project-sentinelmail.svg" alt="SentinelMail, BEC investigation and payment-fraud containment" width="32.6%"></a>
   <a href="https://github.com/dhruvsarohaa/AWS"><img src="./assets/project-airday.svg" alt="Airday, India outdoor air planner" width="32.6%"></a>
+</p>
+
+<p>
+  <a href="https://github.com/dhruvsarohaa/MediRoutine-Next"><img src="./assets/project-mediroutine-next.svg" alt="MediRoutine Next, Flutter and FastAPI BackendNext" width="32.6%"></a>
+  <a href="https://github.com/dhruvsarohaa/Code-Companion"><img src="./assets/project-code-companion.svg" alt="Code Companion, AI README generator and GitHub exporter" width="32.6%"></a>
   <a href="https://github.com/dhruvsarohaa/medalert-swift"><img src="./assets/project-medalert.svg" alt="MedAlert for iOS" width="32.6%"></a>
 </p>
 
